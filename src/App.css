@@ -1,0 +1,27 @@
+.active{
+    border: 1px solid green;
+    border-radius: 5px;
+    color:white;
+    background-color: green;
+}
+.inactive{
+    
+    border: 1px solid red;
+    border-radius: 5px;
+    color:white;
+    background-color: red;
+}
+
+.Active-Nabar{
+    border: 1px solid blue;
+    background-color: blue;
+    color:white;
+}
+.success{
+    
+   color: green;
+}
+.error{
+    color: red;
+    ;
+}
